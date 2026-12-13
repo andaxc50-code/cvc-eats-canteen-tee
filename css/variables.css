@@ -1,0 +1,2 @@
+/* ตัวแปรธีมสีฟ้าไซไฟวิทยาลัย */
+:root{--primary:#0284C7;--sky:#0EA5E9;--cyan:#38BDF8;--deep:#0369A1;--navy:#082F49;--soft:#E0F2FE;--surface:#F0F9FF;--line:#BAE6FD;--line-2:#7DD3FC;--font:"Prompt","Noto Sans Thai","Sarabun",sans-serif;--radius:12px;--glow:0 0 18px rgba(56,189,248,.45);--shadow:0 2px 6px rgba(3,105,161,.15);--safe-b:env(safe-area-inset-bottom,0px);--z-nav:40;--z-modal:50;--z-gate:80}

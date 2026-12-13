@@ -1,0 +1,2 @@
+/* พิมพ์ / บันทึก PDF เฉพาะส่วนสรุปผลการทดลองใช้งาน */
+@media print{header,#bnav,#fcart,.no-print,#gate,#modal,#toast,nav{display:none!important}body{background:#fff}#summary{border:0;box-shadow:none;font-size:14pt}}

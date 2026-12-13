@@ -1,0 +1,7 @@
+/* หน้าล็อกอินไซไฟสีฟ้าวิทยาลัย */
+.gate{position:fixed;inset:0;z-index:var(--z-gate);display:flex;align-items:center;justify-content:center;padding:1rem;overflow:auto;background:linear-gradient(rgba(56,189,248,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(56,189,248,.12) 1px,transparent 1px),var(--surface);background-size:32px 32px}
+.gate.hidden{display:none}
+.gcard{width:100%;max-width:420px;background:#fff;border:1px solid var(--line-2);border-radius:18px;box-shadow:var(--glow);padding:1.2rem}
+.gtitle{font-family:ui-monospace,monospace;font-weight:700;color:var(--deep);text-align:center;font-size:.95rem;letter-spacing:.04em}
+.gtab{font-size:.75rem;padding:.35rem .6rem;border-radius:999px;border:1px solid var(--line-2);color:var(--deep);background:var(--soft)}
+.gtab.on{background:var(--primary);color:#fff;border-color:var(--primary)}

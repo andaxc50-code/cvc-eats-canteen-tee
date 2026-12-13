@@ -1,0 +1,10 @@
+/* มุมมองมือถือ / กรอบแอป */
+#bnav{display:none;position:fixed;left:0;right:0;bottom:0;z-index:var(--z-nav);background:#fff;border-top:1px solid var(--line-2);padding-bottom:var(--safe-b)}
+#bnav button{flex:1;min-height:52px;font-size:.75rem;color:var(--deep)}
+#bnav button.on{color:#fff;background:var(--primary)}
+#fcart{position:fixed;left:.75rem;right:.75rem;bottom:calc(60px + var(--safe-b));z-index:var(--z-nav);display:flex;justify-content:space-between;align-items:center;background:var(--primary);color:#fff;border-radius:14px;padding:.7rem 1rem;box-shadow:var(--glow);font-weight:600}
+#fcart.hidden{display:none}
+body.is-mobile #bnav,body.mobile-frame #bnav{display:flex}
+body.mobile-frame{background:#bae6fd}
+body.mobile-frame #shell{max-width:430px;margin:12px auto;background:var(--surface);border-radius:28px;box-shadow:0 10px 40px rgba(3,105,161,.35);min-height:90vh;overflow:hidden}
+body.mobile-frame #bnav,body.mobile-frame #fcart{max-width:430px;margin:0 auto}

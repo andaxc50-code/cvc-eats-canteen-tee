@@ -1,0 +1,8 @@
+/* สไตล์หลักธีมสีฟ้า (ส่วนที่เหลือใช้ Tailwind CDN) */
+body{font-family:var(--font);background:var(--surface);color:var(--navy)}
+.noscroll::-webkit-scrollbar{display:none}
+.btn{border-radius:var(--radius);padding:.5rem .9rem;font-weight:600;font-size:.875rem;min-height:40px}
+.g{background:var(--primary);color:#fff;box-shadow:var(--shadow)}
+.inp{width:100%;border:1px solid var(--line-2);border-radius:10px;padding:.6rem .75rem;font-size:.9rem;background:#fff;min-height:44px}
+.chip{background:rgba(255,255,255,.18);border:1px solid rgba(186,230,253,.7);border-radius:999px;padding:.25rem .75rem;font-size:.75rem;color:#fff}
+.bg-white{border:1px solid var(--line)}

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="th"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>CVC EATS - สั่งอาหารล่วงหน้า โรงอาหารวิทยาลัยอาชีวศึกษาชุมพร</title>
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/variables.css"><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/login-gate.css"><link rel="stylesheet" href="css/mobile-app.css"><link rel="stylesheet" href="css/print-summary.css">
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+</head>
+<body class="pb-24"><div id="shell">
+<header class="sticky top-0 z-30 text-white" style="background:linear-gradient(135deg,#082F49 0%,#0369A1 45%,#0284C7 80%,#0EA5E9 100%)">
+ <div class="max-w-3xl mx-auto p-2 flex flex-wrap gap-2 items-center"><b class="text-lg">CVC EATS</b>
+  <button id="syncbadge" class="chip" onclick="openAbout()"></button><span id="ubadge" class="text-xs"></span>
+  <button class="chip" onclick="toggleMobile()">มุมมองมือถือ / เต็มจอ</button><button class="chip" onclick="openAbout()">เกี่ยวกับโครงการ</button><button class="chip" onclick="logout()">ล็อกเอาต์ / กลับหน้าล็อกอิน</button></div>
+ <nav class="bg-white text-sky-900 border-b border-sky-200"><div class="max-w-3xl mx-auto p-2 flex flex-wrap gap-2 items-center">
+  <button id="nb-c" class="btn" onclick="navHome()">ผู้สั่งอาหาร (นักศึกษา / บุคลากร)</button>
+  <button id="nb-m" class="btn" onclick="go('m')">ร้านค้า (Merchant Dashboard)</button>
+  <button id="nb-a" class="btn" onclick="go('a')">ผู้ดูแลระบบ (Admin อนุมัติร้านค้า) <span id="abadge" class="bg-red-500 text-white rounded-full px-1.5 text-xs"></span></button>
+  <button id="snd" class="btn bg-sky-100" onclick="toggleSound()"></button><button class="btn bg-sky-100" onclick="resetAll()">รีเซ็ตข้อมูลเริ่มต้น</button></div></nav>
+</header>
+<main id="app" class="max-w-3xl mx-auto p-3"></main></div>
+<div id="fcart" class="hidden" onclick="openCart()"><span></span><b>ดูตะกร้า / สั่งเลย</b></div>
+<div id="bnav"><button id="bn-c" onclick="navHome()">🍜<br>หน้าหลัก/เมนู</button><button id="bn-o" onclick="navOrders()">🧾<br>ออเดอร์ของฉัน</button><button id="bn-m" onclick="go('m')">🏪<br>ร้านค้า</button><button id="bn-a" onclick="go('a')">👤<br>บัญชี/แอดมิน</button></div>
+<div id="modal" class="hidden fixed inset-0 z-50 bg-black/50 flex items-end sm:items-center justify-center"><div id="mbox" class="bg-white w-full sm:max-w-lg max-h-[92vh] overflow-y-auto rounded-t-3xl sm:rounded-3xl p-4"></div></div>
+<div id="toast" class="fixed bottom-24 left-1/2 -translate-x-1/2 bg-[#082F49] text-white px-4 py-2 rounded-full text-sm hidden z-[90]"></div>
+<div id="gate" class="gate hidden"></div>
+<script src="js/config.js"></script><script src="js/validators.js"></script><script src="js/mock-data.js"></script><script src="js/firebase-sync.js"></script><script src="js/storage.js"></script><script src="js/audio.js"></script><script src="js/auth.js"></script><script src="js/cart.js"></script><script src="js/customer.js"></script><script src="js/merchant.js"></script><script src="js/admin.js"></script><script src="js/ui-helpers.js"></script><script src="js/app.js"></script>
+</body></html>
